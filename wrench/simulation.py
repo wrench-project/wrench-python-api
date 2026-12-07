@@ -514,6 +514,9 @@ class Simulation:
                                           json_data=data)
         response = r.json()
 
+        if not response["wrench_api_request_success"]:
+            raise WRENCHException(response["failure_cause"])
+
         # Create the workflow
         workflow = Workflow(self, response["workflow_name"])
 
