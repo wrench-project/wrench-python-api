@@ -2,7 +2,7 @@
     "name": "seismology-515-5000-1.0-150000000-icelake-1-3-1726679025.json",
     "description": "Instance generated with WfCommons - https://wfcommons.org",
     "createdAt": "2024-09-18T17:03:48.048484+00:00",
-    "schemaVersion": "1.5",
+    "schemaVersion": "1.6",
     "author": {
         "name": "cc",
         "email": "support@wfcommons.org"
