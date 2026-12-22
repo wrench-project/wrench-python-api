@@ -62,7 +62,7 @@ jobs:
           #wrench-daemon &
           #echo "PID=$!" >> $GITHUB_ENV
           # END WITHOUT DOCKER
-          docker run --name wrench-daemon-container -v `pwd`:/home/wrench wrenchproject/wrench:unstable wrench-daemon &
+          docker run -d --name wrench-daemon-container -v "$PWD:/home/wrench" wrenchproject/wrench:unstable wrench-daemon 
       - name: Install the wrench Python API
         run: |
           # WIThOUT DOCKER
